@@ -1,4 +1,4 @@
-# ETHICALHACK LAB
+# ETHICAL HACK LAB
 
 **An Interactive Ethical Hacking and Cybersecurity Awareness Training Platform**
 
@@ -209,7 +209,8 @@ Capture screenshots locally after launching the app and place them inside `docs/
 
 | Page | Placeholder |
 | --- | --- |
-| Landing Page | `docs/screenshots/01-landing.png` |
+| Landing Page | <img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/092e846f-df70-41d4-984c-888f79033e7d" />
+ |
 | Home Dashboard & Analytics | <img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/26fc4a08-4e68-4e98-a8be-579ceee01844" />
  |
 | Brute-Force Attack Simulator | <img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/c9138f05-745b-487a-94b8-2f467731eec3" /> <img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/9eef9483-6498-4d6b-be2d-2df8fefffbf3" />
@@ -227,4 +228,4 @@ Capture screenshots locally after launching the app and place them inside `docs/
  |
 | Learning Center |<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/62f12521-cc2a-49b0-aad9-e04f17839581" />
  |
-| Admin Dashboard | `docs/screenshots/10-admin.png` |
+
