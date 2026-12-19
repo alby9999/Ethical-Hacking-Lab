@@ -1,0 +1,19 @@
+{
+  "name": "ethicalhack-lab",
+  "version": "1.0.0",
+  "description": "ETHICALHACK LAB — An Interactive Ethical Hacking and Cybersecurity Awareness Training Platform",
+  "private": true,
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "preview:frontend": "npm --prefix frontend run preview",
+    "dev:backend": ".venv\\Scripts\\python.exe backend/app.py",
+    "init:db": ".venv\\Scripts\\python.exe backend/database/init_db.py",
+    "test:backend": ".venv\\Scripts\\pytest.exe backend/tests/test_api.py -v"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

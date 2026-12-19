@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: ethicalhack-lab-api
+    runtime: python
+    plan: free
+    rootDir: .
+    buildCommand: pip install -r backend/requirements.txt && python backend/database/init_db.py
+    startCommand: gunicorn --chdir backend app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.9
+      - key: FLASK_ENV
+        value: production
+      - key: FLASK_DEBUG
+        value: "0"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
+      - key: SESSION_COOKIE_SAMESITE
+        value: None
+      - key: SESSION_COOKIE_SECURE
+        value: "1"
+      - key: DATABASE_PATH
+        value: data/ethicalhack_lab.db
+      - key: SQLI_SANDBOX_DB_PATH
+        value: data/sqli_sandbox.db
+      - key: PERMANENT_SESSION_LIFETIME_HOURS
+        value: "24"
