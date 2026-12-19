@@ -210,12 +210,21 @@ Capture screenshots locally after launching the app and place them inside `docs/
 | Page | Placeholder |
 | --- | --- |
 | Landing Page | `docs/screenshots/01-landing.png` |
-| Home Dashboard & Analytics | `docs/screenshots/02-dashboard.png` |
-| Brute-Force Attack Simulator | `docs/screenshots/03-brute-force.png` |
-| Phishing Awareness Lab | `docs/screenshots/04-phishing.png` |
-| SQL Injection Lab | `docs/screenshots/05-sqli.png` |
-| Network Security Lab | `docs/screenshots/06-network.png` |
-| Malware & Keylogger Awareness | `docs/screenshots/07-malware.png` |
-| Cybersecurity Quiz & Report | `docs/screenshots/08-quiz.png` |
-| Learning Center | `docs/screenshots/09-learning-center.png` |
+| Home Dashboard & Analytics | <img width="1917" height="873" alt="image" src="https://github.com/user-attachments/assets/26fc4a08-4e68-4e98-a8be-579ceee01844" />
+ |
+| Brute-Force Attack Simulator | <img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/c9138f05-745b-487a-94b8-2f467731eec3" /> <img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/9eef9483-6498-4d6b-be2d-2df8fefffbf3" />
+
+ |
+| Phishing Awareness Lab | <img width="1917" height="875" alt="image" src="https://github.com/user-attachments/assets/83a8e0bc-9c8e-4378-9a2d-16e62b67c79b" />
+ |
+| SQL Injection Lab |<img width="1917" height="877" alt="image" src="https://github.com/user-attachments/assets/0054f77a-ddb4-4c0a-bfc1-7a57153c61c8" />
+ |
+| Network Security Lab |<img width="1917" height="877" alt="image" src="https://github.com/user-attachments/assets/f11fb8d8-d4d0-40ce-bf8a-805fcba90f14" />
+ |
+| Malware & Keylogger Awareness | <img width="1917" height="875" alt="image" src="https://github.com/user-attachments/assets/df281b8e-8398-44a6-ac2d-b88b0ad4aa03" />
+ |
+| Cybersecurity Quiz | <img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/f6c82d6c-a65f-4bb9-9a00-611af983591c" />
+ |
+| Learning Center |<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/62f12521-cc2a-49b0-aad9-e04f17839581" />
+ |
 | Admin Dashboard | `docs/screenshots/10-admin.png` |
