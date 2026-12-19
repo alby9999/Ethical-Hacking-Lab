@@ -21,6 +21,10 @@
   ],
   "rewrites": [
     {
+      "source": "/api/:path*",
+      "destination": "https://ethicalhack-lab-backend.onrender.com/api/:path*"
+    },
+    {
       "source": "/((?!api/|assets/|favicon\\.png|logo-.*\\.png).*)",
       "destination": "/index.html"
     }
